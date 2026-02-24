@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/health-and-wellness/static/css/main.3b71cc2a.css",
+    "main.js": "/health-and-wellness/static/js/main.166e1aa5.js",
+    "static/js/453.e1977215.chunk.js": "/health-and-wellness/static/js/453.e1977215.chunk.js",
+    "index.html": "/health-and-wellness/index.html",
+    "main.3b71cc2a.css.map": "/health-and-wellness/static/css/main.3b71cc2a.css.map",
+    "main.166e1aa5.js.map": "/health-and-wellness/static/js/main.166e1aa5.js.map",
+    "453.e1977215.chunk.js.map": "/health-and-wellness/static/js/453.e1977215.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.166e1aa5.js"
+  ]
+}
